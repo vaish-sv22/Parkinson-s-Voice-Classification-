@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parkinson's Disease Prediction</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style2.css') }}">
+</head>
+<body>
+<div class="container">
+<h1>Parkinson's Disease Detection</h1>
+<form action="/predict" method="POST">
+<div class="form-group">
+<label>MDVP: Fo (Hz)</label>
+<input type="number" step="any" name="MDVP_Fo" required>
+</div>
+<div class="form-group">
+<label>MDVP: Fhi (Hz)</label>
+<input type="number" step="any" name="MDVP_Fhi" required>
+</div>
+<div class="form-group">
+<label>MDVP: Flo (Hz)</label>
+<input type="number" step="any" name="MDVP_Flo" required>
+</div>
+<div class="form-group">
+<label>MDVP: Jitter (%)</label>
+<input type="number" step="any" name="MDVP_Jitter" required>
+</div>
+<div class="form-group">
+<label>MDVP: Jitter (Abs)</label>
+<input type="number" step="any" name="MDVP_Jitter_Abs" required>
+</div>
+<div class="form-group">
+<label>MDVP: RAP</label>
+<input type="number" step="any" name="MDVP_RAP" required>
+</div>
+<div class="form-group">
+<label>MDVP: PPQ</label>
+<input type="number" step="any" name="MDVP_PPQ" required>
+</div>
+<div class="form-group">
+<label>Jitter: DDP</label>
+<input type="number" step="any" name="Jitter_DDP" required>
+</div>
+<div class="form-group">
+<label>MDVP: Shimmer</label>
+<input type="number" step="any" name="MDVP_Shimmer" required>
+</div>
+<div class="form-group">
+<label>MDVP: Shimmer (dB)</label>
+<input type="number" step="any" name="MDVP_Shimmer_dB" required>
+</div>
+<div class="form-group">
+<label>Shimmer: APQ3</label>
+<input type="number" step="any" name="Shimmer_APQ3" required>
+</div>
+<div class="form-group">
+<label>Shimmer: APQ5</label>
+<input type="number" step="any" name="Shimmer_APQ5" required>
+</div>
+<div class="form-group">
+<label>MDVP: APQ</label>
+<input type="number" step="any" name="MDVP_APQ" required>
+</div>
+<div class="form-group">
+<label>Shimmer: DDA</label>
+<input type="number" step="any" name="Shimmer_DDA" required>
+</div>
+<div class="form-group">
+<label>NHR</label>
+<input type="number" step="any" name="NHR" required>
+</div>
+<div class="form-group">
+<label>HNR</label>
+<input type="number" step="any" name="HNR" required>
+</div>
+<div class="form-group">
+<label>RPDE</label>
+<input type="number" step="any" name="RPDE" required>
+</div>
+<div class="form-group">
+<label>DFA</label>
+<input type="number" step="any" name="DFA" required>
+</div>
+<div class="form-group">
+<label>Spread1</label>
+<input type="number" step="any" name="spread1" required>
+</div>
+<div class="form-group">
+<label>Spread2</label>
+<input type="number" step="any" name="spread2" required>
+</div>
+<div class="form-group">
+<label>D2</label>
+<input type="number" step="any" name="D2" required>
+</div>
+<div class="form-group">
+<label>PPE</label>
+<input type="number" step="any" name="PPE" required>
+</div>
+
+<input type="submit" value="Predict">
+</form>
+</div>
+</body>
+</html>
